@@ -13,6 +13,8 @@ sites:
     url: https://stdlib.io/gh/status
   - name: Analytics
     url: https://analytics.stdlib.io
+  - name: Annotations Dashboard
+    url: https://fixme.stdlib.io
   - name: Status Page
     url: https://status.stdlib.io
 
