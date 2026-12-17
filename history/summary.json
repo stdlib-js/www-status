@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 395,
-    "timeDay": 317,
-    "timeWeek": 314,
-    "timeMonth": 313,
+    "timeDay": 384,
+    "timeWeek": 337,
+    "timeMonth": 327,
     "timeYear": 395,
     "dailyMinutesDown": {
       "2025-12-31": 106
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 76,
-    "timeDay": 117,
-    "timeWeek": 140,
-    "timeMonth": 140,
+    "timeDay": 144,
+    "timeWeek": 147,
+    "timeMonth": 145,
     "timeYear": 89,
     "dailyMinutesDown": {
       "2025-12-31": 106
@@ -50,10 +50,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 552,
-    "timeDay": 574,
-    "timeWeek": 703,
-    "timeMonth": 641,
+    "time": 544,
+    "timeDay": 610,
+    "timeWeek": 701,
+    "timeMonth": 654,
     "timeYear": 525,
     "dailyMinutesDown": {
       "2025-12-31": 106
@@ -70,11 +70,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 74,
-    "timeDay": 135,
-    "timeWeek": 138,
-    "timeMonth": 133,
-    "timeYear": 87,
+    "time": 75,
+    "timeDay": 152,
+    "timeWeek": 143,
+    "timeMonth": 138,
+    "timeYear": 88,
     "dailyMinutesDown": {
       "2025-12-31": 105
     }
@@ -91,10 +91,28 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 733,
-    "timeDay": 522,
-    "timeWeek": 660,
-    "timeMonth": 721,
+    "timeDay": 589,
+    "timeWeek": 667,
+    "timeMonth": 734,
     "timeYear": 733,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Annotations Dashboard",
+    "url": "https://fixme.stdlib.io",
+    "icon": "https://icons.duckduckgo.com/ip3/fixme.stdlib.io.ico",
+    "slug": "annotations-dashboard",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 222,
+    "timeDay": 222,
+    "timeWeek": 222,
+    "timeMonth": 222,
+    "timeYear": 222,
     "dailyMinutesDown": {}
   },
   {
@@ -109,10 +127,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 274,
-    "timeDay": 340,
+    "timeDay": 299,
     "timeWeek": 216,
-    "timeMonth": 243,
-    "timeYear": 281,
+    "timeMonth": 245,
+    "timeYear": 280,
     "dailyMinutesDown": {
       "2025-12-31": 105
     }
