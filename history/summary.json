@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/stdlib.io.ico",
     "slug": "website",
     "status": "down",
-    "uptime": "99.97%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.98%",
+    "uptime": "99.96%",
+    "uptimeDay": "86.03%",
+    "uptimeWeek": "98.00%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.96%",
     "time": 391,
-    "timeDay": 107,
-    "timeWeek": 285,
-    "timeMonth": 337,
+    "timeDay": 0,
+    "timeWeek": 270,
+    "timeMonth": 341,
     "timeYear": 358,
     "dailyMinutesDown": {
-      "2026-12-31": 2
+      "2026-12-31": 201
     }
   },
   {
@@ -25,18 +25,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/stdlib.io.ico",
     "slug": "documentation",
     "status": "down",
-    "uptime": "99.97%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.98%",
+    "uptime": "99.96%",
+    "uptimeDay": "86.04%",
+    "uptimeWeek": "98.01%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.96%",
     "time": 78,
-    "timeDay": 40,
-    "timeWeek": 114,
+    "timeDay": 0,
+    "timeWeek": 104,
     "timeMonth": 146,
     "timeYear": 92,
     "dailyMinutesDown": {
-      "2026-12-31": 1
+      "2026-12-31": 201
     }
   },
   {
@@ -45,18 +45,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/blog.stdlib.io.ico",
     "slug": "development-blog",
     "status": "down",
-    "uptime": "99.95%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.98%",
+    "uptime": "99.94%",
+    "uptimeDay": "86.05%",
+    "uptimeWeek": "98.01%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.96%",
     "time": 545,
-    "timeDay": 327,
-    "timeWeek": 546,
-    "timeMonth": 658,
-    "timeYear": 526,
+    "timeDay": 0,
+    "timeWeek": 537,
+    "timeMonth": 662,
+    "timeYear": 525,
     "dailyMinutesDown": {
-      "2026-12-31": 1
+      "2026-12-31": 201
     }
   },
   {
@@ -65,18 +65,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/stdlib.io.ico",
     "slug": "git-hub-reporting",
     "status": "down",
-    "uptime": "99.97%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.98%",
+    "uptime": "99.96%",
+    "uptimeDay": "86.07%",
+    "uptimeWeek": "98.01%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.96%",
     "time": 77,
-    "timeDay": 37,
-    "timeWeek": 114,
-    "timeMonth": 143,
+    "timeDay": 0,
+    "timeWeek": 104,
+    "timeMonth": 144,
     "timeYear": 91,
     "dailyMinutesDown": {
-      "2026-12-31": 1
+      "2026-12-31": 201
     }
   },
   {
@@ -85,18 +85,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/analytics.stdlib.io.ico",
     "slug": "analytics",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.93%",
+    "uptimeDay": "86.08%",
+    "uptimeWeek": "98.01%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.93%",
     "time": 722,
-    "timeDay": 440,
-    "timeWeek": 551,
-    "timeMonth": 633,
+    "timeDay": 0,
+    "timeWeek": 526,
+    "timeMonth": 637,
     "timeYear": 722,
     "dailyMinutesDown": {
-      "2026-12-31": 1
+      "2026-12-31": 200
     }
   },
   {
@@ -105,18 +105,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/fixme.stdlib.io.ico",
     "slug": "annotations-dashboard",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.00%",
+    "uptimeDay": "86.10%",
+    "uptimeWeek": "98.01%",
+    "uptimeMonth": "99.00%",
+    "uptimeYear": "99.00%",
     "time": 245,
-    "timeDay": 161,
-    "timeWeek": 245,
+    "timeDay": 0,
+    "timeWeek": 204,
     "timeMonth": 245,
     "timeYear": 245,
     "dailyMinutesDown": {
-      "2026-12-31": 1
+      "2026-12-31": 200
     }
   },
   {
@@ -126,17 +126,17 @@
     "slug": "status-page",
     "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.98%",
+    "uptimeDay": "86.11%",
+    "uptimeWeek": "98.02%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.96%",
     "time": 277,
-    "timeDay": 279,
-    "timeWeek": 518,
-    "timeMonth": 327,
+    "timeDay": 0,
+    "timeWeek": 572,
+    "timeMonth": 326,
     "timeYear": 288,
     "dailyMinutesDown": {
-      "2026-12-31": 0
+      "2026-12-31": 200
     }
   }
 ]
