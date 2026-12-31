@@ -4,19 +4,19 @@
     "url": "https://stdlib.io",
     "icon": "https://icons.duckduckgo.com/ip3/stdlib.io.ico",
     "slug": "website",
-    "status": "down",
-    "uptime": "99.96%",
-    "uptimeDay": "86.03%",
-    "uptimeWeek": "98.00%",
-    "uptimeMonth": "99.54%",
-    "uptimeYear": "99.96%",
+    "status": "up",
+    "uptime": "99.95%",
+    "uptimeDay": "67.91%",
+    "uptimeWeek": "95.42%",
+    "uptimeMonth": "98.94%",
+    "uptimeYear": "99.91%",
     "time": 391,
-    "timeDay": 0,
-    "timeWeek": 270,
+    "timeDay": 344,
+    "timeWeek": 280,
     "timeMonth": 341,
     "timeYear": 358,
     "dailyMinutesDown": {
-      "2026-12-31": 201
+      "2026-12-31": 462
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://stdlib.io/docs/api/status",
     "icon": "https://icons.duckduckgo.com/ip3/stdlib.io.ico",
     "slug": "documentation",
-    "status": "down",
-    "uptime": "99.96%",
-    "uptimeDay": "86.04%",
-    "uptimeWeek": "98.01%",
-    "uptimeMonth": "99.54%",
-    "uptimeYear": "99.96%",
-    "time": 78,
-    "timeDay": 0,
-    "timeWeek": 104,
-    "timeMonth": 146,
+    "status": "up",
+    "uptime": "99.95%",
+    "uptimeDay": "67.92%",
+    "uptimeWeek": "95.42%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "99.91%",
+    "time": 79,
+    "timeDay": 205,
+    "timeWeek": 118,
+    "timeMonth": 148,
     "timeYear": 92,
     "dailyMinutesDown": {
-      "2026-12-31": 201
+      "2026-12-31": 462
     }
   },
   {
@@ -44,19 +44,19 @@
     "url": "https://blog.stdlib.io",
     "icon": "https://icons.duckduckgo.com/ip3/blog.stdlib.io.ico",
     "slug": "development-blog",
-    "status": "down",
-    "uptime": "99.94%",
-    "uptimeDay": "86.05%",
-    "uptimeWeek": "98.01%",
-    "uptimeMonth": "99.54%",
-    "uptimeYear": "99.96%",
+    "status": "up",
+    "uptime": "99.93%",
+    "uptimeDay": "67.93%",
+    "uptimeWeek": "95.42%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "99.91%",
     "time": 545,
-    "timeDay": 0,
-    "timeWeek": 537,
-    "timeMonth": 662,
+    "timeDay": 612,
+    "timeWeek": 548,
+    "timeMonth": 660,
     "timeYear": 525,
     "dailyMinutesDown": {
-      "2026-12-31": 201
+      "2026-12-31": 462
     }
   },
   {
@@ -64,19 +64,19 @@
     "url": "https://stdlib.io/gh/status",
     "icon": "https://icons.duckduckgo.com/ip3/stdlib.io.ico",
     "slug": "git-hub-reporting",
-    "status": "down",
-    "uptime": "99.96%",
-    "uptimeDay": "86.07%",
-    "uptimeWeek": "98.01%",
-    "uptimeMonth": "99.54%",
-    "uptimeYear": "99.96%",
+    "status": "up",
+    "uptime": "99.95%",
+    "uptimeDay": "67.95%",
+    "uptimeWeek": "95.42%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "99.91%",
     "time": 77,
-    "timeDay": 0,
-    "timeWeek": 104,
-    "timeMonth": 144,
+    "timeDay": 205,
+    "timeWeek": 119,
+    "timeMonth": 146,
     "timeYear": 91,
     "dailyMinutesDown": {
-      "2026-12-31": 201
+      "2026-12-31": 462
     }
   },
   {
@@ -84,19 +84,19 @@
     "url": "https://analytics.stdlib.io",
     "icon": "https://icons.duckduckgo.com/ip3/analytics.stdlib.io.ico",
     "slug": "analytics",
-    "status": "down",
-    "uptime": "99.93%",
-    "uptimeDay": "86.08%",
-    "uptimeWeek": "98.01%",
-    "uptimeMonth": "99.54%",
-    "uptimeYear": "99.93%",
+    "status": "up",
+    "uptime": "99.84%",
+    "uptimeDay": "67.96%",
+    "uptimeWeek": "95.42%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "99.84%",
     "time": 722,
-    "timeDay": 0,
-    "timeWeek": 526,
-    "timeMonth": 637,
+    "timeDay": 702,
+    "timeWeek": 551,
+    "timeMonth": 639,
     "timeYear": 722,
     "dailyMinutesDown": {
-      "2026-12-31": 200
+      "2026-12-31": 461
     }
   },
   {
@@ -104,19 +104,19 @@
     "url": "https://fixme.stdlib.io",
     "icon": "https://icons.duckduckgo.com/ip3/fixme.stdlib.io.ico",
     "slug": "annotations-dashboard",
-    "status": "down",
-    "uptime": "99.00%",
-    "uptimeDay": "86.10%",
-    "uptimeWeek": "98.01%",
-    "uptimeMonth": "99.00%",
-    "uptimeYear": "99.00%",
-    "time": 245,
-    "timeDay": 0,
-    "timeWeek": 204,
-    "timeMonth": 245,
-    "timeYear": 245,
+    "status": "up",
+    "uptime": "97.72%",
+    "uptimeDay": "67.97%",
+    "uptimeWeek": "95.42%",
+    "uptimeMonth": "97.72%",
+    "uptimeYear": "97.72%",
+    "time": 252,
+    "timeDay": 344,
+    "timeWeek": 224,
+    "timeMonth": 252,
+    "timeYear": 252,
     "dailyMinutesDown": {
-      "2026-12-31": 200
+      "2026-12-31": 461
     }
   },
   {
@@ -124,19 +124,19 @@
     "url": "https://status.stdlib.io",
     "icon": "https://icons.duckduckgo.com/ip3/status.stdlib.io.ico",
     "slug": "status-page",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "86.11%",
-    "uptimeWeek": "98.02%",
-    "uptimeMonth": "99.54%",
-    "uptimeYear": "99.96%",
+    "status": "up",
+    "uptime": "99.97%",
+    "uptimeDay": "67.98%",
+    "uptimeWeek": "95.43%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "99.91%",
     "time": 277,
-    "timeDay": 0,
-    "timeWeek": 572,
-    "timeMonth": 326,
+    "timeDay": 111,
+    "timeWeek": 506,
+    "timeMonth": 320,
     "timeYear": 288,
     "dailyMinutesDown": {
-      "2026-12-31": 200
+      "2026-12-31": 461
     }
   }
 ]
